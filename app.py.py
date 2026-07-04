@@ -29,7 +29,7 @@ st.set_page_config(
     layout="centered"
 )
 
-st.title("🏠 House Price Prediction")
+st.title("🏠612 House Price Prediction")
 st.write("Predict house price using Linear Regression")
 
 # -----------------------------------
